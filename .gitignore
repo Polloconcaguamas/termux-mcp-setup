@@ -1,0 +1,13 @@
+# Archivos de sistema
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración local
+*.local
+*.backup
+
+# Logs
+*.log
